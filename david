@@ -19,7 +19,7 @@
   </div>
 
   <audio id="sfx" preload="auto">
-    <source src="SOUND_URL_GOES_HERE.mp3" type="audio/mpeg">
+    <source src="ffmpeg -i prank_sound.wav -codec:a libmp3lame -b:a 192k prank_sound.mp3" type="audio/mpeg">
   </audio>
 
   <script>
